@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pět kiláků – začni běhat bez zranění</title>
+<meta name="description" content="Praktický průvodce pro začínající běžce: kalkulačka tempa, osmitýdenní plán na 5 km a kontakt.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">Pět kiláků</a>
+<nav aria-label="Hlavní menu"><ul>
+<li><a href="index.html" aria-current="page">Úvod</a></li>
+<li><a href="plan.html">Plán na 5 km</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+</ul></nav></div></header>
+<section class="hero"><div class="wrap">
+<div>
+<h1>Z gauče na <em>5 km</em> za osm týdnů</h1>
+<p>Jednoduchý průvodce pro každého, kdo chce začít běhat a nevzdat to po druhém týdnu. Spočítej si tempo, vyber si plán a zaškrtávej hotové týdny.</p>
+</div>
+<div class="calc">
+<h2>Kalkulačka tempa</h2>
+<form id="pace" novalidate>
+<label for="dist">Vzdálenost</label>
+<select id="dist"><option value="5">5 km</option><option value="10">10 km</option><option value="21.0975">Půlmaraton</option><option value="42.195">Maraton</option></select>
+<label for="time">Cílový čas (mm:ss nebo h:mm:ss)</label>
+<input id="time" inputmode="numeric" placeholder="např. 28:30" autocomplete="off">
+<p class="err" id="pace-err" role="alert"></p>
+<button type="submit">Spočítat tempo</button>
+</form>
+<div class="result" id="pace-out" aria-live="polite">Zadej čas a uvidíš tempo na kilometr i rychlost.</div>
+</div>
+</div></section>
+<main>
+<section><div class="wrap">
+<h2>Tři pravidla pro začátek</h2>
+<div class="cols">
+<div><h3>Běž pomalu</h3><p>Tempo, při kterém se dá povídat. Většina začátečníků běhá rychleji, než by měla, a proto skončí vyčerpaná nebo zraněná.</p></div>
+<div><h3>Střídej běh a chůzi</h3><p>Tělo si zvyká na zátěž postupně. Intervaly běhu a chůze jsou základ <a href="plan.html">osmitýdenního plánu</a>.</p></div>
+<div><h3>Dej tělu pauzu</h3><p>Tři tréninky týdně stačí. Mezi nimi se svaly a šlachy adaptují, a právě tehdy se zlepšuješ.</p></div>
+</div></div></section>
+<section style="background:#fff"><div class="wrap">
+<h2>Co si vzít na sebe</h2>
+<p>Zpočátku stačí pohodlné boty s tlumením a oblečení, které nedře. Boty vyber podle toho, jak ti sedí, ne podle ceny. Za tmy se hodí reflexní prvek nebo čelovka.</p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<span>Studentský projekt, VŠB-TUO, 2026</span>
+<span>Do Vánoc zbývá <strong id="xmas">…</strong></span>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

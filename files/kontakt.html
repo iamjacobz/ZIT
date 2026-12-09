@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Pět kiláků</title>
+<meta name="description" content="Praktický průvodce pro začínající běžce: kalkulačka tempa, osmitýdenní plán na 5 km a kontakt.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">Pět kiláků</a>
+<nav aria-label="Hlavní menu"><ul>
+<li><a href="index.html">Úvod</a></li>
+<li><a href="plan.html">Plán na 5 km</a></li>
+<li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+</ul></nav></div></header>
+<main><section><div class="wrap">
+<h1 style="font-size:clamp(2rem,6vw,3.4rem)">Napiš mi</h1>
+<p>Máš tip na trasu, dotaz k plánu nebo chceš společně běhat? Vyplň formulář. Je to ukázkový formulář bez odesílání na server.</p>
+<form class="contact" id="contact" novalidate>
+<label for="name">Jméno</label>
+<input id="name" autocomplete="name"><p class="err" data-for="name"></p>
+<label for="email">E-mail</label>
+<input id="email" type="email" autocomplete="email"><p class="err" data-for="email"></p>
+<label for="level">Jak často běháš?</label>
+<select id="level"><option value="">Vyber</option><option>Ještě nezačínám</option><option>Občas</option><option>Pravidelně</option></select><p class="err" data-for="level"></p>
+<label for="msg">Zpráva (min. 10 znaků)</label>
+<textarea id="msg" rows="5"></textarea><p class="err" data-for="msg"></p>
+<button type="submit">Odeslat zprávu</button>
+</form>
+<div class="ok" id="ok" hidden role="status"></div>
+</div></section></main>
+<footer class="site"><div class="wrap">
+<span>Studentský projekt, VŠB-TUO, 2026</span>
+<span>Do Vánoc zbývá <strong id="xmas">…</strong></span>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plán na 5 km – Pět kiláků</title>
+<meta name="description" content="Praktický průvodce pro začínající běžce: kalkulačka tempa, osmitýdenní plán na 5 km a kontakt.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">Pět kiláků</a>
+<nav aria-label="Hlavní menu"><ul>
+<li><a href="index.html">Úvod</a></li>
+<li><a href="plan.html" aria-current="page">Plán na 5 km</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+</ul></nav></div></header>
+<main><section><div class="wrap">
+<h1 style="font-size:clamp(2rem,6vw,3.4rem)">Osmitýdenní plán na 5 km</h1>
+<p>Tři tréninky týdně (například úterý, čtvrtek, sobota). Každý trénink začni 5 minutami svižné chůze a skonči 5 minutami chůze.</p>
+<div class="progress" aria-live="polite"><span id="prog-text">Hotovo 0 z 8 týdnů</span><div class="bar"><span id="prog-bar"></span></div></div>
+<div class="tablewrap"><table>
+<caption class="sr" style="position:absolute;left:-9999px">Plán běhání po týdnech</caption>
+<thead><tr><th>Týden</th><th>Trénink (3× týdně)</th><th>Celkem běhu</th><th>Hotovo</th></tr></thead>
+<tbody id="plan">
+<tr><td>1</td><td>8× (1 min běh, 2 min chůze)</td><td>8 min</td><td class="chk"><input type="checkbox" aria-label="Týden 1 hotový"></td></tr>
+<tr><td>2</td><td>6× (2 min běh, 2 min chůze)</td><td>12 min</td><td class="chk"><input type="checkbox" aria-label="Týden 2 hotový"></td></tr>
+<tr><td>3</td><td>5× (3 min běh, 2 min chůze)</td><td>15 min</td><td class="chk"><input type="checkbox" aria-label="Týden 3 hotový"></td></tr>
+<tr><td>4</td><td>4× (5 min běh, 2 min chůze)</td><td>20 min</td><td class="chk"><input type="checkbox" aria-label="Týden 4 hotový"></td></tr>
+<tr><td>5</td><td>3× (8 min běh, 2 min chůze)</td><td>24 min</td><td class="chk"><input type="checkbox" aria-label="Týden 5 hotový"></td></tr>
+<tr><td>6</td><td>2× (12 min běh, 2 min chůze)</td><td>24 min</td><td class="chk"><input type="checkbox" aria-label="Týden 6 hotový"></td></tr>
+<tr><td>7</td><td>20 min v kuse, pak 5 min chůze</td><td>20 min</td><td class="chk"><input type="checkbox" aria-label="Týden 7 hotový"></td></tr>
+<tr><td>8</td><td>Nonstop 30 minut, cca 5 km</td><td>30 min</td><td class="chk"><input type="checkbox" aria-label="Týden 8 hotový"></td></tr>
+</tbody></table></div>
+<p style="color:var(--muted);margin-top:1rem">Zaškrtnuté týdny si prohlížeč pamatuje. Pokud tě něco bolí, týden zopakuj a nepokračuj silou.</p>
+</div></section></main>
+<footer class="site"><div class="wrap">
+<span>Studentský projekt, VŠB-TUO, 2026</span>
+<span>Do Vánoc zbývá <strong id="xmas">…</strong></span>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
